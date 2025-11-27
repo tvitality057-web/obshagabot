@@ -1,0 +1,14 @@
+{
+  "https://t.me/+sIWMFJevJlM0MWMy": {
+    "user_id": "7740364880",
+    "expire": 1764160556.4150026,
+    "used": false,
+    "issued_ts": 1764159656.4150026
+  },
+  "https://t.me/+WqMJtTS-7EMzNDli": {
+    "user_id": "7969870017",
+    "expire": 1764178046.0234957,
+    "used": true,
+    "issued_ts": 1764177146.0234957
+  }
+}

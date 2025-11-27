@@ -1,0 +1,37 @@
+{
+  "7740364880": {
+    "cabinet": "408",
+    "first_name": "Андрей",
+    "username": "tazaliy17",
+    "waiting_for": null,
+    "status": "declined",
+    "ts": 1764159644.764356,
+    "photo_file_id": "AgACAgIAAxkBAAIB4Gkm8KGBy1n-gcG7NMEfsFZsfArFAAKwD2sb-2A5SWFvofSdotkCAQADAgADeQADNgQ",
+    "requested_ts": 1764159650.6079154,
+    "approved_ts": 1764159656.3293743,
+    "status_note": "invited_but_not_in_group"
+  },
+  "7595754539": {
+    "cabinet": "208",
+    "first_name": "nefor",
+    "username": "n3f0rma1n0st",
+    "waiting_for": null,
+    "status": "declined",
+    "ts": 1764160136.8244224,
+    "photo_file_id": "AgACAgIAAxkBAAIB6Wkm8o6iD_z55Ui_5QqBGI0d18oHAAKXDmsb7uw4SSgZmPcoEEsgAQADAgADeAADNgQ",
+    "requested_ts": 1764160143.678218
+  },
+  "7969870017": {
+    "cabinet": "230",
+    "first_name": "марьяна",
+    "username": "aquamaryana",
+    "waiting_for": null,
+    "status": "banned",
+    "ts": 1764177138.2023373,
+    "photo_file_id": "AgACAgIAAxkBAAIB_2knNPhKY88l4sHxuh8qf53yP52LAAJlDWsbRxg4SbmmO1afrbzqAQADAgADeAADNgQ",
+    "requested_ts": 1764177143.9700751,
+    "approved_ts": 1764177145.928346,
+    "status_note": "invited_but_not_in_group",
+    "banned_ts": 1764177179.7018397
+  }
+}
